@@ -1,0 +1,5 @@
+# USDZ MIME type for AR Quick Look
+AddType model/vnd.usdz+zip .usdz
+
+# Optional: allow cross-origin (useful for local testing with some servers)
+Header set Access-Control-Allow-Origin "*"
