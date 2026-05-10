@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <title>ARサイズ確認デモ | Vircre</title>
+  <title>ARアニメーションデモ | Vircre</title>
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
@@ -169,18 +169,18 @@
       </svg>
     </div>
 
-    <h1>ARサイズ確認デモ</h1>
+    <h1>ARアニメーションデモ</h1>
 
     <p class="description">
-      iPhoneで会議室内に3Dモデルを表示し、<br>実際のサイズ感を確認できます。
+      iPhoneのSafariで開き、アニメーション付き3DモデルをAR表示できます。
     </p>
 
     <!--
-      AR Quick Look requires: <a rel="ar"><img ...><a>
+      AR Quick Look requires: <a rel="ar"><img ...></a>
       The <img> is invisible (1px) and used only as the required child element.
       iOS Safari detects rel="ar" and launches AR Quick Look on tap.
     -->
-    <a class="ar-link" rel="ar" href="assets/model.usdz" id="ar-link">
+    <a class="ar-link" rel="ar" href="https://developer.apple.com/augmented-reality/quick-look/models/rover/LunarRover_English.reality" id="ar-link">
       <img src="" alt="" width="1" height="1" style="position:absolute;opacity:0;pointer-events:none;">
       <div class="ar-button">
         <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -188,11 +188,11 @@
           <line x1="12" y1="2" x2="12" y2="22"/>
           <line x1="2" y1="7" x2="22" y2="7"/>
         </svg>
-        ARで見る
+        Lunar RoverをARで見る
       </div>
     </a>
 
-    <p class="notice">iPhoneのSafariで開いてください</p>
+    <p class="notice">ChromeやLINE内ブラウザでは正常に動かない場合があります。iPhoneのSafariで開いてください。</p>
   </div>
 
   <div class="unsupported-banner" id="unsupported-banner">
